@@ -1,0 +1,16 @@
+Student|juan_dc|pass123|2023-00145|BSIT|IT 101 - Intro to Computing;IT 102 - Programming 1;MATH 1 - College Algebra;ENG 1 - Purposive Communication;IT 201 - Data Structures;IT 205 - Database Systems||
+Student|maria_s|pass123|2024-00321|BS Accountancy|ACC 101 - Financial Accounting;ECON 1 - Principles of Economics;STAT 1 - Statistics;FIN 201 - Business Finance||
+Worker|carlo_r|pass123||||Metro Logistics Inc.|Warehouse Supervisor
+WorkingStudent|ana_l|pass123|2023-00789|BSCS|CS 101 - Discrete Math;CS 102 - Object-Oriented Programming;CS 210 - Algorithms;PE 3 - Individual Sports|Bean Street Cafe|Barista
+Student|kristoff|kristoff|25-0529-833|BSCpE|||
+Student|toffy|toffy|26-0987-654|BSCpE|||
+Worker|julierns|julian||||Cebu Institute of Technology - University|Teacher / Professor
+WorkingStudent|rihanna|rihanna|26-2789-76|BS Accountancy||BSP|Accountant
+Student|red|redd|23-0987-46|BSCPE|||
+Student|redd|redd|23-0987-12|BSCPE|||
+WorkingStudent|dwayne|ginger|19-0530-707|BSCPE||DOST|Programmer
+Student|vann|vann|25-0934-234|BSCPE|IT 101 - Programming||
+Worker|kris|kris||||Avida|CC agent
+Student|nina|nina|23-4543-654|BSEE|||
+WorkingStudent|bruh|bruh|23-3456-789|BSCS||avida|agent
+Worker|breh|breh||||breh|breh

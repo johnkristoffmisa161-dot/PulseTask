@@ -1,0 +1,6 @@
+\|afaf|asfaf|2026-1-1|1|0|T|0|1st Semester 2026-2027
+oop presentation|OOP 1|Exam|2026-12-10|1|0|T|0|1st Semester 2026-2027
+Pickleball|-|Leisure|2027-5-9|1|0|A|0|1st Semester 2026-2027
+Phone repair|EE lab|Exam|2027-1-12|3|0|T|0|1st Semester 2026-2027
+Philo Reading|PHILO|Study|2027-6-4|6|0|T|0|1st Semester 2026-2027
+Org meeting|-|Academic|2026-12-11|2|1|A|0|1st Semester 2026-2027

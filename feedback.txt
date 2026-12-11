@@ -1,0 +1,12 @@
+juan_dc|Student|2024-01-10 19:05|4|Very helpful for tracking my assignments.
+carlo_r|Worker|2024-04-02 08:30|3|Would be nice to have recurring tasks for weekly reports.
+ana_l|Working Student|2024-06-15 22:10|5|Love that I can separate school and work tasks.
+maria_s|Student|2024-09-03 13:45|4|The deadline reminders saved me before my exam.
+juan_dc|Student|2025-02-21 16:20|2|Please let me pick dates with arrows instead of typing.
+carlo_r|Worker|2025-07-30 07:55|4|Priority sorting works well for my team's deadlines.
+ana_l|Working Student|2025-11-08 23:00|3|Add a dark mode or color themes please.
+maria_s|Student|2026-03-12 10:15|5|Clean and easy to use. The progress chart is motivating.
+juan_dc|Student|2026-08-25 18:40|5|Arrow key menus are so much better now!
+carlo_r|Worker|2026-11-19 09:05|4|Could you add an export to Excel option?
+redd|Student|2026-12-10 13:47|5|its actually good, need some notifs pop up
+kristoff|Student|2026-12-11 10:16|5|bro its so nice because my grades have been increasing

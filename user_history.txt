@@ -1,0 +1,60 @@
+kristoff|Student|2026-12-11 03:53|Logged in
+julierns|Worker|2026-12-11 03:56|Logged in
+kristoff|Student|2026-12-11 04:04|Logged in
+kristoff|Student|2026-12-11 04:05|Logged out
+maria_s|Student|2026-12-11 04:07|Logged in
+kristoff|Student|2026-12-11 08:31|Logged in
+kristoff|Student|2026-12-11 08:31|Logged out
+kristoff|Student|2026-12-11 09:26|Logged in
+kristoff|Student|2026-12-11 09:27|Logged out
+kristoff|Student|2026-12-11 09:27|Logged in
+kristoff|Student|2026-12-11 09:29|Logged out
+kris|Worker|2026-12-11 09:29|Created account
+kris|Worker|2026-12-11 09:29|Logged in
+kris|Worker|2026-12-11 09:30|Logged out
+kristoff|Student|2026-12-11 09:30|Logged in
+kristoff|Student|2026-12-11 09:30|Logged out
+kristoff|Student|2026-12-11 09:51|Logged in
+kristoff|Student|2026-12-11 09:51|Logged out
+nina|Student|2026-12-11 09:52|Created account
+nina|Student|2026-12-11 09:52|Logged in
+kristoff|Student|2026-12-11 09:56|Logged in
+kristoff|Student|2026-12-11 09:59|Logged in
+kris|Worker|2026-12-11 10:01|Logged in
+kris|Worker|2026-12-11 10:04|Logged in
+kris|Worker|2026-12-11 10:04|Logged in
+kris|Worker|2026-12-11 10:04|Logged in
+kristoff|Student|2026-12-11 10:13|Logged in
+kristoff|Student|2026-12-11 10:15|Logged in
+kristoff|Student|2026-12-11 10:22|Logged in
+kristoff|Student|2026-12-11 10:25|Logged in
+kristoff|Student|2026-12-11 10:26|Logged out
+nina|Student|2026-12-11 10:26|Logged in
+nina|Student|2026-12-11 10:27|Logged out
+bruh|Working Student|2026-12-11 10:28|Created account
+bruh|Working Student|2026-12-11 10:28|Logged in
+breh|Worker|2026-12-11 10:33|Created account
+breh|Worker|2026-12-11 10:33|Logged in
+breh|Worker|2026-12-11 10:40|Logged in
+nina|Student|2026-12-11 10:41|Logged in
+nina|Student|2026-12-11 10:45|Logged in
+nina|Student|2026-12-11 10:46|Logged out
+dwayne|Working Student|2026-12-11 10:47|Logged in
+breh|Worker|2026-12-11 10:51|Logged in
+breh|Worker|2026-12-11 10:57|Logged in
+breh|Worker|2026-12-11 10:59|Logged in
+kristoff|Student|2026-12-11 11:18|Logged in
+kristoff|Student|2026-12-11 11:24|Logged out
+kristoff|Student|2026-12-11 18:07|Logged in
+kristoff|Student|2026-12-11 18:08|Logged out
+dwayne|Working Student|2026-12-11 18:08|Logged in
+dwayne|Working Student|2026-12-11 18:09|Logged out
+breh|Worker|2026-12-11 18:09|Logged in
+breh|Worker|2026-12-11 18:10|Logged out
+nina|Student|2026-12-11 18:10|Logged in
+rihanna|Working Student|2026-12-11 18:13|Logged in
+rihanna|Working Student|2026-12-11 18:13|Logged out
+redd|Student|2026-12-11 18:13|Logged in
+redd|Student|2026-12-11 18:13|Logged out
+dwayne|Working Student|2026-12-11 18:14|Logged in
+dwayne|Working Student|2026-12-11 18:20|Logged in
